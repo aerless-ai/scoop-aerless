@@ -1,17 +1,17 @@
 {
-    "version": "0.2.8",
+    "version": "0.2.9",
     "description": "Aerless, picture tool and coding assistant for the terminal",
     "homepage": "https://aerless.ai",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/aerless-ai/aerless-code/releases/download/v0.2.8/aerless-windows-x64.exe",
-                "https://github.com/aerless-ai/aerless-code/releases/download/v0.2.8/aerless-code-windows-x64-baseline.exe"
+                "https://github.com/aerless-ai/aerless-code/releases/download/v0.2.9/aerless-windows-x64.exe",
+                "https://github.com/aerless-ai/aerless-code/releases/download/v0.2.9/aerless-code-windows-x64-baseline.exe"
             ],
             "hash": [
                 "7caab31a6df721b381c494aff94c9313db189d7ac3b92cfb75121edc48c963bd",
-                "b84e007c40a2008faab5f5b85a0c528d39dd780fb4371968a5fc703bb53474fa"
+                "37cc371b010288ddb22229fb07879cb2bb6a3f4ba0019f398f9f259366faf11a"
             ]
         }
     },
